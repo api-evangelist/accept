@@ -159,6 +159,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Accept Midas Overlay](https://apis.io/overlays/accept/accept-midas-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Accept API Rules](https://apis.io/rules/accept/accept-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -183,18 +189,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.2** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 52.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 42.1 |
+| Contract governance | 18.2 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 73.2 |
 | Access clarity | 0.0 |
 
-**Agent readiness 34.2** — agent-ready
+**Agent readiness 33.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -219,6 +225,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
